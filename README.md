@@ -10,6 +10,9 @@ I enjoy building dashboards that tell a story, cleaning data, and finding patter
 ![SQL](https://img.shields.io/badge/sql-sql-A9CCE3?style=flat-square)
 ![BI](https://img.shields.io/badge/bi-tableau%20%7C%20power%20bi-F5CBA7?style=flat-square)
 ![Python](https://img.shields.io/badge/python-pandas-F7DC6F?style=flat-square)
+![HTML](https://shields.io)
+![CSS](https://shields.io)
+![JavaScript](https://shields.io)
 
 🔗 **Let’s connect**  
 💼 [LinkedIn](https://www.linkedin.com/in/flores1212/)  

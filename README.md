@@ -6,13 +6,14 @@ I'm Christian — a data analyst & Informatics student who likes turning messy d
 I enjoy building dashboards that tell a story, cleaning data, and finding patterns hiding in spreadsheets 
 
 ![Role](https://img.shields.io/badge/role-data%20analyst-7FB3D5?style=flat-square)
-![Excel](https://img.shields.io/badge/excel-analysis-AED6F1?style=flat-square)
-![SQL](https://img.shields.io/badge/sql-sql-A9CCE3?style=flat-square)
-![BI](https://img.shields.io/badge/bi-tableau%20%7C%20power%20bi-F5CBA7?style=flat-square)
-![Python](https://img.shields.io/badge/python-pandas-F7DC6F?style=flat-square)
-![HTML](https://img.shields.io/badge/html-HTML5-E34F26?style=flat-square)
-![CSS](https://img.shields.io/badge/css-CSS3-1572B6?style=flat-square)
-![JavaScript](https://img.shields.io/badge/javascript-JS-F7DF1E?style=flat-square&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-analysis-AED6F1?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-sql-A9CCE3?style=flat-square)
+![BI](https://img.shields.io/badge/BI-tableau%20%7C%20power%20bi-F5CBA7?style=flat-square)
+![Python](https://img.shields.io/badge/Python-pandas-F7DC6F?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML-HTML5-E34F26?style=flat-square)
+![CSS](https://img.shields.io/badge/CSS-CSS3-1572B6?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-JS-F7DF1E?style=flat-square&logoColor=black)
+![AI Prompt Engineering](https://img.shields.io/badge/AI-Prompt%20Engineering-8A2BE2?style=flat-square)
 
 🔗 **Let’s connect**  
 💼 [LinkedIn](https://www.linkedin.com/in/flores1212/)  

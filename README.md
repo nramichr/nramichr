@@ -15,6 +15,9 @@ I enjoy building dashboards that tell a story, cleaning data, and finding patter
 ![JavaScript](https://img.shields.io/badge/JavaScript-JS-F7DF1E?style=flat-square&logoColor=black)
 ![AI Prompt Engineering](https://img.shields.io/badge/AI-Prompt%20Engineering-8A2BE2?style=flat-square)
 
+My personal website ->
+[Portfolio](https://nramichr.github.io/-flores/)
+
 🔗 **Let’s connect**  
 💼 [LinkedIn](https://www.linkedin.com/in/flores1212/)  
 📊 [Tableau Public](https://public.tableau.com/app/profile/christian.ramirez.flores/vizzes)  
